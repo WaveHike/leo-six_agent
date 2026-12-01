@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 环境与凭据（切勿提交）
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials.json
+config.local.*
+
+# 模型与数据大文件
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+models/
+data/raw/
+cache/
+*.log
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local machine inventories, configuration snapshots and run evidence
+/reports/phase0_*results.json
+/reports/phase1_*preflight*.json
+/reports/phase1_windows_deployment.json
+/reports/phase1_runs/
+/reports/environment_baseline.md
+
+# Publish only reproducibility inputs. Add future manifests/lockfiles here.
+/*
+!/.gitignore
+!/scripts/
+/scripts/**
+!/scripts/*.ps1
+!/scripts/*.sh
